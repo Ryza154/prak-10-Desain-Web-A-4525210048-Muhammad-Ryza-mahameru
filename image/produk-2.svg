@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Kemasan kopi Kintamani Fresh">
+  <rect width="400" height="300" fill="#c8843f"/>
+  <circle cx="340" cy="260" r="90" fill="#ffffff" opacity=".1"/>
+  <circle cx="60" cy="40" r="60" fill="#6b7f5e" opacity=".35"/>
+  <path d="M130 70 H270 L285 255 Q285 268 272 268 H128 Q115 268 115 255 Z" fill="#fffaf3"/>
+  <path d="M130 70 H270 L272 92 H128 Z" fill="#6b7f5e"/>
+  <path d="M135 82 H265" stroke="#fffaf3" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="200" cy="170" r="42" fill="#6b7f5e"/>
+  <!-- ikon jeruk / daun -->
+  <circle cx="200" cy="172" r="20" fill="#f4b45c"/>
+  <path d="M200 152 q14 -12 22 -4 q-8 12 -22 4z" fill="#fffaf3"/>
+  <text x="200" y="240" font-family="Georgia, serif" font-size="18" font-weight="700" text-anchor="middle" fill="#3b2418">KINTAMANI</text>
+  <text x="200" y="258" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#7a6a5f" letter-spacing="2">LIGHT ROAST</text>
+</svg>

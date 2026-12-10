@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Kemasan kopi Robusta Malam">
+  <rect width="400" height="300" fill="#2b1d15"/>
+  <circle cx="60" cy="60" r="80" fill="#c8843f" opacity=".18"/>
+  <circle cx="350" cy="250" r="70" fill="#6b7f5e" opacity=".3"/>
+  <!-- bintang malam -->
+  <g fill="#f7efe3" opacity=".8">
+    <circle cx="320" cy="50" r="2.5"/><circle cx="350" cy="90" r="2"/>
+    <circle cx="70" cy="200" r="2"/><circle cx="45" cy="130" r="2.5"/>
+  </g>
+  <path d="M130 70 H270 L285 255 Q285 268 272 268 H128 Q115 268 115 255 Z" fill="#3b2418" stroke="#c8843f" stroke-width="2"/>
+  <path d="M130 70 H270 L272 92 H128 Z" fill="#c8843f"/>
+  <path d="M135 82 H265" stroke="#2b1d15" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="200" cy="170" r="42" fill="#c8843f"/>
+  <!-- bulan sabit -->
+  <path d="M212 148 a26 26 0 1 0 0 44 a21 21 0 1 1 0 -44z" fill="#2b1d15"/>
+  <text x="200" y="240" font-family="Georgia, serif" font-size="18" font-weight="700" text-anchor="middle" fill="#f7efe3">ROBUSTA</text>
+  <text x="200" y="258" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#c8843f" letter-spacing="2">DARK ROAST</text>
+</svg>

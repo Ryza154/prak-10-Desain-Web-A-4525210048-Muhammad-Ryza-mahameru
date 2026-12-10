@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Kemasan kopi Gayo Selaras">
+  <rect width="400" height="300" fill="#5a3a28"/>
+  <circle cx="330" cy="50" r="80" fill="#ffffff" opacity=".07"/>
+  <circle cx="50" cy="270" r="70" fill="#c8843f" opacity=".25"/>
+  <!-- kantong kopi -->
+  <path d="M130 70 H270 L285 255 Q285 268 272 268 H128 Q115 268 115 255 Z" fill="#f7efe3"/>
+  <path d="M130 70 H270 L272 92 H128 Z" fill="#c8843f"/>
+  <path d="M135 82 H265" stroke="#f7efe3" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="200" cy="170" r="42" fill="#5a3a28"/>
+  <path d="M182 176 q18 -36 36 0 q-18 22 -36 0z" fill="#f7efe3"/>
+  <path d="M200 148 v46" stroke="#5a3a28" stroke-width="3"/>
+  <text x="200" y="240" font-family="Georgia, serif" font-size="18" font-weight="700" text-anchor="middle" fill="#3b2418">GAYO</text>
+  <text x="200" y="258" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" fill="#7a6a5f" letter-spacing="2">MEDIUM ROAST</text>
+</svg>

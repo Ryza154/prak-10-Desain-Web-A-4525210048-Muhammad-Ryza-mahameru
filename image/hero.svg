@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Secangkir kopi panas dikelilingi biji kopi">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7efe3"/><stop offset="1" stop-color="#efe2cf"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9dcc8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" rx="28" fill="url(#bg)"/>
+  <circle cx="470" cy="90" r="70" fill="#c8843f" opacity=".18"/>
+  <circle cx="110" cy="340" r="90" fill="#6b7f5e" opacity=".2"/>
+  <!-- uap -->
+  <g fill="none" stroke="#c8843f" stroke-width="7" stroke-linecap="round" opacity=".75">
+    <path d="M250 120 C230 95 270 85 250 55"/>
+    <path d="M300 125 C280 95 320 80 300 45"/>
+    <path d="M350 120 C330 95 370 85 350 55"/>
+  </g>
+  <!-- piring -->
+  <ellipse cx="300" cy="335" rx="190" ry="34" fill="#3b2418"/>
+  <ellipse cx="300" cy="327" rx="175" ry="26" fill="#5a3a28"/>
+  <!-- cangkir -->
+  <path d="M195 170 H405 V250 C405 305 360 335 300 335 C240 335 195 305 195 250 Z" fill="url(#cup)"/>
+  <path d="M405 195 H440 C475 195 475 270 430 270 H398" fill="none" stroke="#e9dcc8" stroke-width="18" stroke-linecap="round"/>
+  <ellipse cx="300" cy="170" rx="105" ry="24" fill="#3b2418"/>
+  <ellipse cx="300" cy="172" rx="92" ry="17" fill="#6a4128"/>
+  <path d="M255 172 q20 -12 45 0 t45 0" fill="none" stroke="#d9a066" stroke-width="5" stroke-linecap="round"/>
+  <!-- logo kecil di cangkir -->
+  <circle cx="300" cy="248" r="30" fill="#6b7f5e"/>
+  <path d="M286 252 q14 -26 28 0 q-14 16 -28 0z" fill="#f7efe3"/>
+  <!-- biji kopi -->
+  <g fill="#3b2418">
+    <ellipse cx="90" cy="130" rx="24" ry="16" transform="rotate(-30 90 130)"/>
+    <ellipse cx="520" cy="300" rx="24" ry="16" transform="rotate(25 520 300)"/>
+    <ellipse cx="540" cy="190" rx="20" ry="13" transform="rotate(-10 540 190)"/>
+    <ellipse cx="70" cy="240" rx="20" ry="13" transform="rotate(35 70 240)"/>
+  </g>
+  <g stroke="#f7efe3" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M74 138 Q90 126 106 122" transform="rotate(0)"/>
+    <path d="M504 308 Q520 296 536 292"/>
+    <path d="M528 194 Q540 187 552 185"/>
+    <path d="M58 247 Q70 240 82 236"/>
+  </g>
+</svg>
